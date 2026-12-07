@@ -1,0 +1,20 @@
+# IterativeRotationsAssignments (IRA / SOFI)
+
+> Shape-matching, optimal rotation/assignment (IRA), and point-group symmetry finder (SOFI) library in Fortran with C and Python interfaces.
+
+- Repository: https://github.com/mammasmias/IterativeRotationsAssignments
+
+## Capabilities
+
+- **IRA**: Optimal rotation, translation, and permutation assignment between atomic configurations (including unequal atom counts via CShDA).
+- **SOFI**: Symmetry Operations FInder for molecular and local atomic environments.
+- Fortran core (`src/`) with C (`interface/ira_c.h`) and Python (`interface/`) bindings.
+
+## Documentation
+
+- [Introduction](intro.rst)
+- [Compilation](compilation.rst)
+- [IRA How-To](howto/ira_howto.rst)
+- [SOFI How-To](howto/sofi_howto.rst)
+- [Python Interface](interf/py_interf.rst)
+- [C Wrappers](src/c_wrappers.rst)

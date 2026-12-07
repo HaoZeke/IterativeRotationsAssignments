@@ -74,6 +74,7 @@ sphinx_rtd_size_width = "90%"
 #html_theme = 'alabaster'
 html_theme = 'sphinx_rtd_theme'
 html_static_path = ['_static']
+html_extra_path = ['robots.txt', 'llms.txt']
 
 
 # -- Breathe configuration -------------------------------------------------
