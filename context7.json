@@ -1,0 +1,23 @@
+{
+  "projectTitle": "IterativeRotationsAssignments",
+  "description": "IRA (Iterative Rotations and Assignments) shape-matching algorithm for comparing atomic structures with optimal permutation and rotation alignment.",
+  "folders": [
+    "docs",
+    "src",
+    "interface",
+    "examples"
+  ],
+  "excludeFolders": [
+    ".git",
+    ".pixi",
+    "build",
+    "tests"
+  ],
+  "excludeFiles": [
+    "pixi.lock"
+  ],
+  "rules": [
+    "Use documented Fortran, C, and Python IRA interfaces for permutation- and rotation-invariant structure alignment.",
+    "Preserve coordinate unit consistency and distance-cutoff thresholds across calls."
+  ]
+}
